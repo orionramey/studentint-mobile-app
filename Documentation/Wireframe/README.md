@@ -4,9 +4,9 @@
 1. Folder: [![text](<B1 Term CRUD Operations>)]
     - [![B1: Add New Term control](<B1 Term CRUD Operations/B_-__User_selection__B1_Add_New_Term_control__center-top__displays_add_new_term_form_.png>)]
 2. Folder: [text](<B2 Course CRUD Operations>)
-    - [ B2: Current Term ](<B2 Course CRUD Operations/B_-__User_selection__B2_Current_Term_.png>):
-        - [B2a: Edit Icon](<B2 Course CRUD Operations/B2_-__User_selection__B2a_Edit_Icon__top_right__displays_term_edit_form__.png>)
-        - [B2b: Add Course control](<B2 Course CRUD Operations/B2_-__User_selection__B2b_Add_Course_control__center-top__displays_add_course_form_.png>)
+    - [![B2: Current Term ](<B2 Course CRUD Operations/B_-__User_selection__B2_Current_Term_.png>):]
+        - [![B2a: Edit Icon](<B2 Course CRUD Operations/B2_-__User_selection__B2a_Edit_Icon__top_right__displays_term_edit_form__.png>)]
+        - [![B2b: Add Course control](<B2 Course CRUD Operations/B2_-__User_selection__B2b_Add_Course_control__center-top__displays_add_course_form_.png>)]
         - [![B2c: Active course](<B2 Course CRUD Operations/B2_-__User_selection__B2c_Active_course__center-botton__displays_course_detail_.png>)]
         - [![B2d: Edit Icon](<B2 Course CRUD Operations/B2c_-__User_selection__B2d_Edit_Icon__top_right__displays_selected_course_edit_form_.png>)]
 3. Folder: [B3 Assessment CRUD Operations](<B3 Assessment CRUD Operations>)
