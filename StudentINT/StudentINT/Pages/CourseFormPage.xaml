@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="StudentINT.Pages.CourseFormPage"
+             BackgroundColor="#EAECF5">
+
+    <NavigationPage.TitleView>
+        <Label x:Name="LblPageTitle" Text="Add Course"
+               TextColor="White" FontAttributes="Bold" FontSize="17" VerticalOptions="Center"/>
+    </NavigationPage.TitleView>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,16" Spacing="14">
+
+            <!-- Course Name -->
+            <Label Text="Course Title" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Entry x:Name="EntryName" Placeholder="Introduction to Computer Science"
+                       PlaceholderColor="#BBBBBB" Margin="10,0" HeightRequest="44"/>
+            </Frame>
+
+            <!-- Dates -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <VerticalStackLayout Grid.Column="0" Spacing="6">
+                    <Label Text="Start Date [DatePicker]" FontAttributes="Bold" FontSize="12" TextColor="#333333"/>
+                    <Frame Padding="10,0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                        <DatePicker x:Name="DpStart" Format="MM/dd/yyyy" HeightRequest="44" VerticalOptions="Center"/>
+                    </Frame>
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="1" Spacing="6">
+                    <Label Text="End Date [DatePicker]" FontAttributes="Bold" FontSize="12" TextColor="#333333"/>
+                    <Frame Padding="10,0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                        <DatePicker x:Name="DpEnd" Format="MM/dd/yyyy" HeightRequest="44" VerticalOptions="Center"/>
+                    </Frame>
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- Status -->
+            <Label Text="Course Status [Picker]" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="12,0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Picker x:Name="PickerStatus" HeightRequest="44" VerticalOptions="Center">
+                    <Picker.Items>
+                        <x:String>Plan to Take</x:String>
+                        <x:String>In Progress</x:String>
+                        <x:String>Completed</x:String>
+                        <x:String>Dropped</x:String>
+                    </Picker.Items>
+                </Picker>
+            </Frame>
+
+            <!-- Divider -->
+            <BoxView HeightRequest="1" Color="#DDDDDD" Margin="0,4,0,0"/>
+            <Label Text="Instructor Information" FontAttributes="Italic" FontSize="15" TextColor="DarkSlateGray"/>
+
+            <!-- Instructor Name -->
+            <Label Text="Name" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Entry x:Name="EntryInstructorName" Placeholder="Ex: Jane Smith"
+                       PlaceholderColor="#BBBBBB" Margin="10,0" HeightRequest="44"/>
+            </Frame>
+
+            <!-- Phone -->
+            <Label Text="Phone Number" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Entry x:Name="EntryPhone" Placeholder="Ex: (336) 123-4567"
+                       PlaceholderColor="#BBBBBB" Keyboard="Telephone" Margin="10,0" HeightRequest="44"/>
+            </Frame>
+
+            <!-- Email -->
+            <Label Text="Email Address" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Entry x:Name="EntryEmail" Placeholder="Ex: jsmith@uni.edu"
+                       PlaceholderColor="#BBBBBB" Keyboard="Email" Margin="10,0" HeightRequest="44"/>
+            </Frame>
+
+            <!-- Notes -->
+            <Label Text="Notes (Optional)" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="10" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Editor x:Name="EditorNotes" Placeholder="Type out notes..."
+                        PlaceholderColor="#BBBBBB" HeightRequest="90" AutoSize="Disabled"/>
+            </Frame>
+
+            <!-- Notifications -->
+            <BoxView HeightRequest="1" Color="#DDDDDD"/>
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Grid.Column="0" Spacing="2">
+                    <Label Text="Enable Course Notifications" FontSize="14" TextColor="#333333"/>
+                    <Label Text="Only for start/end dates" FontSize="11" TextColor="#888888"/>
+                </VerticalStackLayout>
+                <Switch x:Name="SwitchNotif" Grid.Column="1"
+                        IsToggled="True" OnColor="#4CAF50" VerticalOptions="Center"/>
+            </Grid>
+
+            <!-- Save / Delete -->
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10" Margin="0,10,0,0">
+                <Button x:Name="BtnSave" Grid.Column="0" Text="Save Course"
+                        Clicked="OnSaveClicked"
+                        BackgroundColor="#1A1A2E" TextColor="White"
+                        FontAttributes="Bold" CornerRadius="10" HeightRequest="50"/>
+                <Button x:Name="BtnDelete" Grid.Column="1" Text="Delete Course"
+                        Clicked="OnDeleteClicked"
+                        BackgroundColor="#D32F2F" TextColor="White"
+                        FontSize="14" CornerRadius="10"
+                        IsVisible="False" WidthRequest="120" HeightRequest="50"/>
+            </Grid>
+
+            <Button Text="Cancel" Clicked="OnCancelClicked"
+                    BackgroundColor="Transparent" TextColor="#666666" FontSize="14"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
