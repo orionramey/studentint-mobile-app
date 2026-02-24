@@ -1,3 +1,11 @@
+# Requirement 11: D1: Post Developlement Recap w/ alignment to Wireframe
+"D.  Examine the wireframe from part B to determine any changes that you made during the development of the mobile application."
+1.  Explain the reasons for any changes made during the development of the mobile application by adding comments within the wireframe. If no changes were made, include that comment.
+> NO CHANGES MADE
+
+2.  Confirm that the wireframe aligns with the completed mobile application from part C after the inclusion of the comments from part D1.
+> CONFIRMING the StudentINT delievered solution aligns w/ wireframe 
+
 # access order 
 START HERE  
 > [!Note]
