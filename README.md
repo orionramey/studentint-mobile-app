@@ -22,20 +22,20 @@ This is a multi-screen mobile application built with **.NET Multi-platform App U
 <!-- Check boxes as requirements are completed UPDATE -->
 | Requirement | Description | Status |
 |:-----------:|-------------|:------:|
-| **A.1** | GitLab(GL) Repository setup| todo |
+| **A.1** | GitLab(GL) Repository setup| DONE |
 | **A.2** | GL commit history | will be built over course of project |
-| **B.1** | Wireframe — academic terms | todo |
-| **B.2** | Wireframe — courses | todo |
-| **B.3** | Wireframe — assessments | todo |
-| **C.1** | Term interface (title, dates) | todo |
-| **C.2** | Term detail view (list 6 courses) | todo |
-| **C.3** | Course detail editing | todo |
-| **C.4** | Course features (assessments, notes, notifications, sharing) | todo |
-| **C.5** | Assessment interface | todo |
-| **C.6** | Seed/evaluation data | todo |
-| **D** | Wireframe change review |todo |
-| **E** | Source file submission | todo |
-| **F** | Professional communication | todo |
+| **B.1** | Wireframe — academic terms | DONE |
+| **B.2** | Wireframe — courses | DONE |
+| **B.3** | Wireframe — assessments | DONE |
+| **C.1** | Term interface (title, dates) | DONE |
+| **C.2** | Term detail view (list 6 courses) | DONE |
+| **C.3** | Course detail editing | DONE |
+| **C.4** | Course features (assessments, notes, notifications, sharing) | DONE |
+| **C.5** | Assessment interface | DONE |
+| **C.6** | Seed/evaluation data | DONE |
+| **D** | Wireframe change review | DONE |
+| **E** | Source file submission | DONE |
+| **F** | Professional communication | DONE |
 
 ## Dependencies 
 
@@ -55,16 +55,14 @@ Since we are not using MVVM architecture:
 | `Share` | Share notes via email/SMS |
 | `SQLite-net` | Local database ORM |
 
-## Repo Structure 
-TODO want to create a diagram maybe using *mermaid.io* or is there a native solution in *GH*?
-
 ## Application User Experience
 
 > [!NOTE]
 > Intended features and functionality captured in folder: [/Documentation/Wireframe](Documentation/Wireframe)
 > - See [Wireframe readme](Documentation/Wireframe/_Wireframe_-_README.md__.png) for context, see [Wireframe & Change Log](Documentation/Wireframe/README.md)
 
-> [!TODO] 
+> [!TODO]
+General tips to make repo usable 
 > 1. Describe intended user *interaction* w/ repository.[^1]
 > 2. Map Requirements to actionable items [^2]//link to be added to requirements 
 > 3. Formatting/Styling[^3]
