@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="StudentINT.Pages.CoursePage"
+             BackgroundColor="#EAECF5">
+
+    <NavigationPage.TitleView>
+        <Label x:Name="LblNavTitle"
+               Text="Course"
+               TextColor="White"
+               FontAttributes="Bold"
+               FontSize="15"
+               VerticalOptions="Center"
+               LineBreakMode="TailTruncation"/>
+    </NavigationPage.TitleView>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,14" Spacing="14">
+
+            <!-- ── Header Card ── -->
+            <Frame BackgroundColor="White" CornerRadius="14" Padding="16,14" HasShadow="True">
+                <Grid ColumnDefinitions="*,Auto">
+                    <VerticalStackLayout Grid.Column="0" Spacing="8">
+                        <Label x:Name="LblCourseName"
+                               FontSize="17" FontAttributes="Bold"
+                               TextColor="#1A1A2E"
+                               LineBreakMode="WordWrap"/>
+                        <Frame x:Name="StatusBadge"
+                               CornerRadius="10" Padding="10,4"
+                               HasShadow="False"
+                               HorizontalOptions="Start">
+                            <Label x:Name="LblStatus"
+                                   FontSize="11" FontAttributes="Bold"
+                                   TextColor="White"/>
+                        </Frame>
+                    </VerticalStackLayout>
+                    <!-- Edit course button -->
+                    <Button Grid.Column="1"
+                            Text="Edit"
+                            Clicked="OnEditCourseClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="#555555"
+                            FontSize="14"
+                            VerticalOptions="Start"/>
+                </Grid>
+            </Frame>
+
+            <!-- ── Course Information Card ── -->
+            <Frame BackgroundColor="White" CornerRadius="14" Padding="16,14" HasShadow="True">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="COURSE INFORMATION"
+                           FontSize="11" FontAttributes="Bold"
+                           TextColor="#888888"/>
+
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                        <VerticalStackLayout Grid.Column="1" Spacing="2">
+                            <Label Text="Course Duration" FontSize="11" TextColor="#888888"/>
+                            <Label x:Name="LblDuration"
+                                   FontSize="14" FontAttributes="Bold" TextColor="#333333"/>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                        <VerticalStackLayout Grid.Column="1" Spacing="2">
+                            <Label Text="Course Notifications" FontSize="11" TextColor="#888888"/>
+                            <Label x:Name="LblNotif"
+                                   FontSize="14" FontAttributes="Bold" TextColor="#333333"/>
+                        </VerticalStackLayout>
+                    </Grid>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- ── Instructor Information Card ── -->
+            <Frame BackgroundColor="White" CornerRadius="14" Padding="16,14" HasShadow="True">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="INSTRUCTOR INFORMATION"
+                           FontSize="11" FontAttributes="Bold"
+                           TextColor="#888888"/>
+
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                        
+                        <VerticalStackLayout Grid.Column="1" Spacing="2">
+                            <Label Text="Name" FontSize="11" TextColor="#888888"/>
+                            <Label x:Name="LblInstructorName"
+                                   FontSize="14" FontAttributes="Bold" TextColor="#333333"/>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                        
+                        <VerticalStackLayout Grid.Column="1" Spacing="2">
+                            <Label Text="Phone" FontSize="11" TextColor="#888888"/>
+                            <Label x:Name="LblPhone"
+                                   FontSize="14" FontAttributes="Bold" TextColor="#333333"/>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                        
+                        <VerticalStackLayout Grid.Column="1" Spacing="2">
+                            <Label Text="Email" FontSize="11" TextColor="#888888"/>
+                            <Label x:Name="LblEmail"
+                                   FontSize="14" FontAttributes="Bold" TextColor="#333333"/>
+                        </VerticalStackLayout>
+                    </Grid>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- ── Notes Card ── -->
+            <Frame BackgroundColor="White" CornerRadius="14" Padding="16,14" HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto,Auto">
+                        <Label Grid.Column="0"
+                               Text="PERSONAL NOTES"
+                               FontSize="11" FontAttributes="Bold"
+                               TextColor="#888888"
+                               VerticalOptions="Center"/>
+                        <Button Grid.Column="1"
+                                Text="Save"
+                                Clicked="OnSaveNotesClicked"
+                                BackgroundColor="Transparent"
+                                TextColor="#555555"
+                                FontSize="10"
+                                WidthRequest="50" HeightRequest="44"/>
+                        <Button Grid.Column="2"
+                                Text="Share"
+                                Clicked="OnShareNotesClicked"
+                                BackgroundColor="Transparent"
+                                TextColor="#555555"
+                                FontSize="10"
+                                WidthRequest="60" HeightRequest="44"/>
+                    </Grid>
+
+                    <Frame BackgroundColor="#FFFDE7" CornerRadius="10"
+                           Padding="12" HasShadow="False" BorderColor="#FFE082">
+                        <Editor x:Name="EditorNotes"
+                                Placeholder="Tap to add notes..."
+                                PlaceholderColor="#BBBBBB"
+                                MinimumHeightRequest="80"
+                                AutoSize="TextChanges"
+                                BackgroundColor="Transparent"/>
+                    </Frame>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- ── Assessments Card ── -->
+            <Frame BackgroundColor="White" CornerRadius="14" Padding="16,14" HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <Label x:Name="LblAssessmentHeader" Text="ASSESSMENTS (0/2)"
+                           FontSize="11" FontAttributes="Bold" TextColor="#888888"/>
+                    <VerticalStackLayout x:Name="AssessmentsStack" Spacing="8"/>
+                    <Button x:Name="BtnAddAssessment" Text="+ Add Assessment"
+                            Clicked="OnAddAssessmentClicked"
+                            BackgroundColor="#1A1A2E" TextColor="White"
+                            FontSize="14" CornerRadius="8" HeightRequest="44"
+                            Margin="0,4,0,0"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+    
