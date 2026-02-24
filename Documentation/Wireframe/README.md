@@ -1,5 +1,9 @@
 # access order 
-0. START HERE [Wireframe - README.md](_Wireframe_-_README.md__.png)
+0. START HERE  
+> [!Caution]
+> Actually go to this page to undestand pictures displayed in [Wireframe - README.md](_Wireframe_-_README.md__.png)
+
+![Wireframe - README.md](_Wireframe_-_README.md__.png)
     - ![B: Terms](_Entrypoint__-_B_Terms.png)
 1. Folder: [B1 Term CRUD Operations](<B1 Term CRUD Operations>):
     - ![B1: Add New Term control](<B1 Term CRUD Operations/B_-__User_selection__B1_Add_New_Term_control__center-top__displays_add_new_term_form_.png>)
