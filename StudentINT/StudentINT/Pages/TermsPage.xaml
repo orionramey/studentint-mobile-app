@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="StudentINT.Pages.TermsPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#EAECF5">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <!-- ── Header ── -->
+        <Grid Grid.Row="0"
+              BackgroundColor="#1A1A2E"
+              Padding="20,48,20,16">
+            <Grid ColumnDefinitions="*,Auto">
+
+                <VerticalStackLayout Grid.Column="0" Spacing="2">
+                    <Label FontSize="26" FontAttributes="Bold" TextColor="White"
+                           Text="StudentINT"/>
+                    <Label FontSize="13" TextColor="#AAAAAA" FontAttributes="Italic"
+                           Text="Track your academic progress per term"/>
+                </VerticalStackLayout>
+
+                <!-- Seed button for C6 evaluation -->
+                <Button Grid.Column="1"
+                        Text="Seed"
+                        Clicked="OnSeedClicked"
+                        BackgroundColor="#2D2D4E"
+                        TextColor="#AAAAAA"
+                        FontSize="11"
+                        CornerRadius="6"
+                        Padding="8,4"
+                        VerticalOptions="Center"/>
+            </Grid>
+        </Grid>
+
+        <!-- ── Body ── -->
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="16,14" Spacing="0">
+
+                <!-- Add Term -->
+                <Button Text="+ Add New Term"
+                        Clicked="OnAddTermClicked"
+                        BackgroundColor="#1A1A2E"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        CornerRadius="10"
+                        HeightRequest="52"
+                        Margin="0,0,0,22"/>
+
+                <!-- Current Terms -->
+                <Label x:Name="LblCurrentHeader"
+                       Text="CURRENT TERM"
+                       FontSize="11" FontAttributes="Bold"
+                       TextColor="#888888" 
+                       Margin="4,0,0,8"/>
+                <VerticalStackLayout x:Name="CurrentStack" Spacing="10" Margin="0,0,0,20"/>
+
+                <!-- Upcoming Terms -->
+                <Label x:Name="LblUpcomingHeader"
+                       Text="UPCOMING"
+                       FontSize="11" FontAttributes="Bold"
+                       TextColor="#888888" 
+                       Margin="4,0,0,8"/>
+                <VerticalStackLayout x:Name="UpcomingStack" Spacing="10" Margin="0,0,0,20"/>
+
+                <!-- Completed Terms -->
+                <Label x:Name="LblCompletedHeader"
+                       Text="COMPLETED"
+                       FontSize="11" FontAttributes="Bold"
+                       TextColor="#888888" 
+                       Margin="4,0,0,8"/>
+                <VerticalStackLayout x:Name="CompletedStack" Spacing="10" Margin="0,0,0,20"/>
+
+                <!-- Empty state -->
+                <Label x:Name="LblEmpty"
+                       Text="No terms yet. Tap '+ Add New Term' to get started."
+                       TextColor="#AAAAAA"
+                       FontSize="14"
+                       HorizontalTextAlignment="Center"
+                       Margin="0,40,0,0"
+                       IsVisible="False"/>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+</ContentPage>
