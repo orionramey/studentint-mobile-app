@@ -4,6 +4,7 @@ START HERE
 > WireFrame initial reference for StudentINT, acts as project context/legend
 ![Wireframe - README.md](_Wireframe_-_README.md__.png)
     - ![B: Terms](_Entrypoint__-_B_Terms.png)
+
 1. Folder: [B1 Term CRUD Operations](<B1 Term CRUD Operations>):
     - ![B1: Add New Term control](<B1 Term CRUD Operations/B_-__User_selection__B1_Add_New_Term_control__center-top__displays_add_new_term_form_.png>)
 2. Folder: [B2: Course CRUD Operations](<B2 Course CRUD Operations>):
