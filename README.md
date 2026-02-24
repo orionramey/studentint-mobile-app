@@ -80,4 +80,4 @@ General tips to make repo usable
 > **Internal documentation**
 > - [Documentation Index](Documentation/README.md)
 > - [Full Requirements / Rubric](Documentation/Requirements.md)
-> - [Wireframe & Change Log](Documentation/Wireframe/README.md)
+> - [Requirement D: Wireframe & After action recap on alignment](Documentation/Wireframe/README.md)
