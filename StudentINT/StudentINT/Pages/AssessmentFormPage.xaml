@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="StudentINT.Pages.AssessmentFormPage"
+             BackgroundColor="#EAECF5">
+
+    <NavigationPage.TitleView>
+        <Label x:Name="LblPageTitle"
+               Text="Add Assessment"
+               TextColor="White"
+               FontAttributes="Bold"
+               FontSize="17"
+               VerticalOptions="Center"/>
+    </NavigationPage.TitleView>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,16" Spacing="14">
+
+            <!-- Assessment Name -->
+            <Label Text="Assessment Name" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Entry x:Name="EntryName"
+                       Placeholder="Ex: C971 Objective Assessment"
+                       PlaceholderColor="#BBBBBB"
+                       Margin="10,0"
+                       HeightRequest="44"/>
+            </Frame>
+
+            <!-- Assessment Type [Picker] -->
+            <Label Text="Assessment Type [Picker]" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="12,0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Picker x:Name="PickerType" HeightRequest="44" VerticalOptions="Center">
+                    <Picker.Items>
+                        <x:String>Objective</x:String>
+                        <x:String>Performance</x:String>
+                    </Picker.Items>
+                </Picker>
+            </Frame>
+
+            <!-- Start Date [DatePicker] -->
+            <Label Text="Start Date [DatePicker]" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="12,0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Grid ColumnDefinitions="*,Auto" HeightRequest="44">
+                    <DatePicker x:Name="DpStart" Format="MM/dd/yyyy"
+                                Grid.Column="0" VerticalOptions="Center"/>
+                    
+                </Grid>
+            </Frame>
+
+            <!-- End / Due Date [DatePicker] -->
+            <Label Text="End Date / Due Date [DatePicker]" FontAttributes="Bold" FontSize="14" TextColor="#333333"/>
+            <Frame Padding="12,0" CornerRadius="8" HasShadow="False" BorderColor="#DDDDDD" BackgroundColor="White">
+                <Grid ColumnDefinitions="*,Auto" HeightRequest="44">
+                    <DatePicker x:Name="DpEnd" Format="MM/dd/yyyy"
+                                Grid.Column="0" VerticalOptions="Center"/>
+                    <Label Grid.Column="1" FontSize="18" VerticalOptions="Center"/>
+                </Grid>
+            </Frame>
+
+            <!-- Notifications toggle -->
+            <BoxView HeightRequest="1" Color="#DDDDDD"/>
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Grid.Column="0" Spacing="2">
+                    <Label Text="Enable Notifications" FontSize="14" TextColor="#333333"/>
+                    <Label Text="Only for start/end dates" FontSize="11" TextColor="#888888"/>
+                </VerticalStackLayout>
+                <Switch x:Name="SwitchNotif"
+                        Grid.Column="1"
+                        IsToggled="True"
+                        OnColor="#4CAF50"
+                        VerticalOptions="Center"/>
+            </Grid>
+
+            <!-- Save / Delete row -->
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10" Margin="0,10,0,0">
+                <Button x:Name="BtnSave"
+                        Grid.Column="0"
+                        Text="Save Assessment"
+                        Clicked="OnSaveClicked"
+                        BackgroundColor="#1A1A2E"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="10"
+                        HeightRequest="50"/>
+                <Button x:Name="BtnDelete"
+                        Grid.Column="1"
+                        Text="Delete"
+                        Clicked="OnDeleteClicked"
+                        BackgroundColor="#D32F2F"
+                        TextColor="White"
+                        FontSize="20"
+                        CornerRadius="10"
+                        IsVisible="False"
+                        WidthRequest="54"
+                        HeightRequest="50"/>
+            </Grid>
+
+            <Button Text="Cancel"
+                    Clicked="OnCancelClicked"
+                    BackgroundColor="Transparent"
+                    TextColor="#666666"
+                    FontSize="14"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
