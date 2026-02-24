@@ -1,8 +1,7 @@
 # access order 
-0. START HERE  
-> [!Caution]
-> Actually go to this page to undestand pictures displayed in [Wireframe - README.md](_Wireframe_-_README.md__.png)
-
+START HERE  
+> [!Note]
+> WireFrame initial reference for StudentINT, acts as project context/legend
 ![Wireframe - README.md](_Wireframe_-_README.md__.png)
     - ![B: Terms](_Entrypoint__-_B_Terms.png)
 1. Folder: [B1 Term CRUD Operations](<B1 Term CRUD Operations>):
