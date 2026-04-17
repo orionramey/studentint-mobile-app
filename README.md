@@ -79,7 +79,7 @@ The Capstone ([studentint](https://github.com/orionramey/studentint)) took the m
 - Introduced the `AcademicRecord` abstract base class with cascade-delete relationships
 - Added **24 xUnit tests** across controllers, models, services, and validation
 - Containerized the API with a multi-stage **Docker** build and **docker-compose** dev stack
-- Deployed to **Railway** with managed Postgres — live URL: https://studentint-deploy-production.up.railway.app
+- Deployed to **Railway** with managed Postgres — live URL: https://studentint-production.up.railway.app
 - Adopted **MVVM** via CommunityToolkit.Mvvm (lifting the C971 constraint)
 - Ran the whole build as 4 Agile/Scrum sprints with 18 issues and 11 graded commits
 
